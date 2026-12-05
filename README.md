@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/accc7fba-dfc0-4753-8853-392ad632c6ef
+
 # ALG0
 
 A demonstration of agent environments and harnesses in finance.
