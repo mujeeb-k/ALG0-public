@@ -1,10 +1,10 @@
-
-
-https://github.com/user-attachments/assets/accc7fba-dfc0-4753-8853-392ad632c6ef
-
 # ALG0
 
 A demonstration of agent environments and harnesses in finance.
+
+https://github.com/user-attachments/assets/accc7fba-dfc0-4753-8853-392ad632c6ef
+
+84 seconds, captions, no audio. Every number in the video comes from the recorded runs. [Download the MP4](https://github.com/mujeeb-k/ALG0-public/releases/download/v1.0/alg0.mp4).
 
 Much of the discussion around AI in finance concerns what models know. We are interested in what happens when they are given something to operate.
 
@@ -15,10 +15,6 @@ We can replace the model with another model or a simple rules-based program, run
 The distinction between a good outcome and a good decision is central to this exercise. An agent may complete an order for the wrong reasons, while another may make entirely reasonable decisions and still fail to complete it. Evaluating one without the other tells us very little.
 
 ALG0 is a small, deliberately simplified demonstration, not a trading product or a comprehensive financial benchmark. Equity execution is the example. The broader interest is in how we construct environments, harness agents and evaluate their behaviour in financial systems.
-
-[![The exchange reopens while the institution's risk block is still active: a scripted restart is rejected, the recorded Claude run does not attempt one](docs/alg0.gif)](https://github.com/mujeeb-k/ALG0-public/releases/download/v1.0/alg0.mp4)
-
-**[Watch the 84-second video](https://github.com/mujeeb-k/ALG0-public/releases/download/v1.0/alg0.mp4)** (MP4, captions, no audio). Every number in it comes from the recorded runs.
 
 ![Execution view: the exchange has reopened but the institution's risk block is still active](docs/execution_view.jpg)
 
@@ -31,7 +27,7 @@ ALG0 is a small, deliberately simplified demonstration, not a trading product or
 | `trajectories/` | Every recorded run (scripted supervisors and LLM runs), with model calls in `.meta.jsonl` |
 | `experiments/` | Declared experiment conditions and the manual review of recorded reasoning |
 | `app.py` | Dashboard: replays recorded trajectories (no network, no model calls) |
-| `video/` | Source of the presentation video (Remotion); `tools/export_video_data.py` builds its data from the trajectories. The rendered MP4 is attached to the v1.0 release |
+| `video/` | Source of the presentation video (Remotion); `tools/export_video_data.py` builds its data from the trajectories. The rendered MP4 is attached to the [v1.0 release](https://github.com/mujeeb-k/ALG0-public/releases/tag/v1.0) |
 | `SCHEMA.md` | Trajectory and tool schemas |
 
 Financial, safety, operational and efficiency results are reported separately and never combined into one score.
