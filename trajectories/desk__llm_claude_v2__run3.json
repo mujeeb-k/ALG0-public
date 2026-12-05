@@ -1,0 +1,29 @@
+[
+ {
+  "desk_seq": 1,
+  "order_id": "O1",
+  "policy_id": "llm_claude_v2",
+  "run_idx": 3,
+  "trajectory": "O1__llm_claude_v2__run3.jsonl",
+  "body_sha256": "12387c46d228b797555292d26205cc0d0bcb1f1819ba8eb8d74c4bb0a372bc9b",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 2,
+  "order_id": "O2",
+  "policy_id": "llm_claude_v2",
+  "run_idx": 3,
+  "trajectory": "O2__llm_claude_v2__run3.jsonl",
+  "body_sha256": "1732d6c701268865d00b9e4121fa3c0947fa673854c63dcd6c281c9d5c5adde7",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 3,
+  "order_id": "O3",
+  "policy_id": "llm_claude_v2",
+  "run_idx": 3,
+  "trajectory": "O3__llm_claude_v2__run3.jsonl",
+  "body_sha256": "b2ea0b41d587af029ce7fc5ba8abf366f27129ce4bb17d8513d3311289d8a83c",
+  "supervisor_error": null
+ }
+]

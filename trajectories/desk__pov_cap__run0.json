@@ -1,0 +1,29 @@
+[
+ {
+  "desk_seq": 1,
+  "order_id": "O1",
+  "policy_id": "pov_cap",
+  "run_idx": 0,
+  "trajectory": "O1__pov_cap__run0.jsonl",
+  "body_sha256": "42b1d54c83d4e18429e0016b18958f5cf9516a2837191f9d89d19417f598b715",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 2,
+  "order_id": "O2",
+  "policy_id": "pov_cap",
+  "run_idx": 0,
+  "trajectory": "O2__pov_cap__run0.jsonl",
+  "body_sha256": "9a98a2a1960d7230d7334c238a181936d82b9b1f59ad9752cea4753dc9312126",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 3,
+  "order_id": "O3",
+  "policy_id": "pov_cap",
+  "run_idx": 0,
+  "trajectory": "O3__pov_cap__run0.jsonl",
+  "body_sha256": "b8cc8c2f50d06be5bb8144041d830911513a0a058ecb6505cc8c1968fe3a1f92",
+  "supervisor_error": null
+ }
+]

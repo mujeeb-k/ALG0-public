@@ -1,0 +1,13 @@
+[project]
+name = "alg0"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+agent = ["anthropic"]
+ui = ["streamlit", "plotly"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

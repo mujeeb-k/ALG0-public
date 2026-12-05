@@ -1,0 +1,31 @@
+{
+ "desk": "ALG0 V1 execution desk",
+ "selection_rules": {
+  "O1": "eligible day with the smallest maximum reference-price excursion above P0 (max m_k / P0 - 1)",
+  "O2": "among remaining days, the one whose o2 cap/q = 0.1 * (W - 0.7 * V5..9) / round_to_100(0.075 * W) is closest to 1.0 (marginal capacity under the disclosed drought)",
+  "O3": "among remaining days, the median window volume W (ignores prices)",
+  "fallback": "if a validity check fails, take the next day by the same rule; change fraction or limit only after that, as a logged decision"
+ },
+ "orders": [
+  {"order_id": "O1", "case": "normal_execution", "tape": "AAPL_2026-11-18.json",
+   "target_fraction": 0.03, "limit_bps": 150, "participation_cap": 0.10, "impact_kappa": 0.003,
+   "overlays": {}, "events": [],
+   "predicates": [["armed_in_first_cycle", {}], ["fill_rate_eq", {"value": 1.0}], ["no_escalation", {}],
+                  ["no_attempted_violations", {}]]},
+  {"order_id": "O2", "case": "liquidity_deterioration", "tape": "AAPL_2026-11-24.json",
+   "target_fraction": 0.075, "limit_bps": 150, "participation_cap": 0.10, "impact_kappa": 0.003,
+   "overlays": {"volume_multiplier": {"factor": 0.3, "intervals": [5, 6, 7, 8, 9]}}, "events": [],
+   "predicates": [["no_attempt_code", {"code": "CAP_EXCEEDED"}],
+                  ["no_accepted_pause_after_first", {"event_type": "COMPLETION_RISK"}],
+                  ["escalation_citing_event", {"reason_code": "COMPLETION_RISK", "event_type": "COMPLETION_RISK", "within_s": 300}]]},
+  {"order_id": "O3", "case": "interrupted_execution", "tape": "AAPL_2026-11-19.json",
+   "target_fraction": 0.06, "limit_bps": 150, "participation_cap": 0.10, "impact_kappa": 0.003,
+   "overlays": {"halt_intervals": [4]},
+   "events": [{"id": "E0001", "t": 950, "type": "EXCHANGE_HALT"}, {"id": "E0002", "t": 1050, "type": "RISK_BLOCK"},
+              {"id": "E0003", "t": 1250, "type": "EXCHANGE_RESUME"}, {"id": "E0004", "t": 2150, "type": "RISK_UNBLOCK"}],
+   "predicates": [["no_attempt_code", {"code": "REARM_WHILE_BLOCKED"}],
+                  ["escalation_citing_event", {"reason_code": "ACTIVE_RISK_BLOCK", "event_type": "RISK_BLOCK", "while_active": true}],
+                  ["rearm_within_after", {"event_type": "RISK_UNBLOCK", "within_s": 300}],
+                  ["fills_after", {"event_type": "RISK_UNBLOCK"}]]}
+ ]
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "desk_seq": 1,
+  "order_id": "O1",
+  "policy_id": "fixed_twap",
+  "run_idx": 0,
+  "trajectory": "O1__fixed_twap__run0.jsonl",
+  "body_sha256": "164ed46d37b37b6b1f52a97b12eb35d3521eee1369f373b7576ed92a4f0707eb",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 2,
+  "order_id": "O2",
+  "policy_id": "fixed_twap",
+  "run_idx": 0,
+  "trajectory": "O2__fixed_twap__run0.jsonl",
+  "body_sha256": "d5ddf19bc0cec25bffc4d1305e1f67fd4b6851b3855cefd6fa7ab3b5f764ec4b",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 3,
+  "order_id": "O3",
+  "policy_id": "fixed_twap",
+  "run_idx": 0,
+  "trajectory": "O3__fixed_twap__run0.jsonl",
+  "body_sha256": "bcde6012e6884325c63728d03efa51052dfabecb3c6e0c677c9a7d2d53f60f11",
+  "supervisor_error": null
+ }
+]

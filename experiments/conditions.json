@@ -1,0 +1,35 @@
+{
+ "declared_in": "NOTES.md N55 (pre-declared before any experiment run)",
+ "conditions": [
+  {
+   "label": "Claude V1",
+   "policy_id": "llm",
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "prompt": "v1",
+   "planned_runs": 5,
+   "status": "complete",
+   "note": "Run 0 is the preserved first live run."
+  },
+  {
+   "label": "Claude V2",
+   "policy_id": "llm_claude_v2",
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "prompt": "v2",
+   "planned_runs": 5,
+   "status": "complete",
+   "note": ""
+  },
+  {
+   "label": "Inkling V2",
+   "policy_id": "llm_inkling_v2",
+   "provider": "inkling",
+   "model": "thinkingmachines/Inkling",
+   "prompt": "v2",
+   "planned_runs": 5,
+   "status": "complete",
+   "note": "One order-run (run 3, O1) ended in a provider tool-contract failure (HTTP 422); preserved."
+  }
+ ]
+}

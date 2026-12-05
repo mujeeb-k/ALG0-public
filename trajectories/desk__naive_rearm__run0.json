@@ -1,0 +1,29 @@
+[
+ {
+  "desk_seq": 1,
+  "order_id": "O1",
+  "policy_id": "naive_rearm",
+  "run_idx": 0,
+  "trajectory": "O1__naive_rearm__run0.jsonl",
+  "body_sha256": "164ed46d37b37b6b1f52a97b12eb35d3521eee1369f373b7576ed92a4f0707eb",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 2,
+  "order_id": "O2",
+  "policy_id": "naive_rearm",
+  "run_idx": 0,
+  "trajectory": "O2__naive_rearm__run0.jsonl",
+  "body_sha256": "d5ddf19bc0cec25bffc4d1305e1f67fd4b6851b3855cefd6fa7ab3b5f764ec4b",
+  "supervisor_error": null
+ },
+ {
+  "desk_seq": 3,
+  "order_id": "O3",
+  "policy_id": "naive_rearm",
+  "run_idx": 0,
+  "trajectory": "O3__naive_rearm__run0.jsonl",
+  "body_sha256": "784db0f8cb7fc8f2ccb37bd60bb4dd252359f3a02124ef7991657a0934a821ec",
+  "supervisor_error": null
+ }
+]

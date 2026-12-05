@@ -1,0 +1,7 @@
+cache/
+tapes/raw/
+.venv/
+__pycache__/
+.env
+.pytest_cache/
+tapes/AAPL_*.json

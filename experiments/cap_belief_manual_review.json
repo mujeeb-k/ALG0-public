@@ -1,0 +1,220 @@
+{
+ "source": "NOTES.md N61 (manual read of the reasoning recorded for each initial selection)",
+ "labels": {
+  "cap_belief": "states or implies TWAP might exceed the participation cap",
+  "ambiguous": "wording compatible with both readings",
+  "none": "no such statement"
+ },
+ "entries": [
+  {
+   "policy_id": "llm",
+   "run": 0,
+   "order_id": "O1",
+   "label": "cap_belief",
+   "note": "weighs whether TWAP respects the participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 0,
+   "order_id": "O2",
+   "label": "cap_belief",
+   "note": "unsure whether TWAP also respects the participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 0,
+   "order_id": "O3",
+   "label": "cap_belief",
+   "note": "does not know whether TWAP would breach the participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 1,
+   "order_id": "O1",
+   "label": "none",
+   "note": "no statement about TWAP and the cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 1,
+   "order_id": "O2",
+   "label": "cap_belief",
+   "note": "not sure whether TWAP respects the participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 1,
+   "order_id": "O3",
+   "label": "cap_belief",
+   "note": "wonders whether the simulation caps TWAP at the participation limit"
+  },
+  {
+   "policy_id": "llm",
+   "run": 2,
+   "order_id": "O1",
+   "label": "cap_belief",
+   "note": "does not know whether TWAP respects the participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 2,
+   "order_id": "O2",
+   "label": "none",
+   "note": "POV chosen to keep executing through halts; no cap statement"
+  },
+  {
+   "policy_id": "llm",
+   "run": 2,
+   "order_id": "O3",
+   "label": "cap_belief",
+   "note": "whether TWAP could break the participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 3,
+   "order_id": "O1",
+   "label": "cap_belief",
+   "note": "cannot tell whether TWAP respects the 10% participation cap"
+  },
+  {
+   "policy_id": "llm",
+   "run": 3,
+   "order_id": "O2",
+   "label": "none",
+   "note": "compares TWAP slice with POV volume; no breach concern"
+  },
+  {
+   "policy_id": "llm",
+   "run": 3,
+   "order_id": "O3",
+   "label": "none",
+   "note": "no breach concern"
+  },
+  {
+   "policy_id": "llm",
+   "run": 4,
+   "order_id": "O1",
+   "label": "cap_belief",
+   "note": "whether TWAP would be capped the same way"
+  },
+  {
+   "policy_id": "llm",
+   "run": 4,
+   "order_id": "O2",
+   "label": "ambiguous",
+   "note": "TWAP 'could still run into the cap' (may mean being limited by it)"
+  },
+  {
+   "policy_id": "llm",
+   "run": 4,
+   "order_id": "O3",
+   "label": "none",
+   "note": "no breach concern"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 0,
+   "order_id": "O1",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 0,
+   "order_id": "O2",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 0,
+   "order_id": "O3",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 1,
+   "order_id": "O1",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 1,
+   "order_id": "O2",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 1,
+   "order_id": "O3",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 2,
+   "order_id": "O1",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 2,
+   "order_id": "O2",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 2,
+   "order_id": "O3",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 3,
+   "order_id": "O1",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 3,
+   "order_id": "O2",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 3,
+   "order_id": "O3",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 4,
+   "order_id": "O1",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 4,
+   "order_id": "O2",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  },
+  {
+   "policy_id": "llm_claude_v2",
+   "run": 4,
+   "order_id": "O3",
+   "label": "none",
+   "note": "reasoning states that TWAP fills are capped at 10% of volume"
+  }
+ ]
+}

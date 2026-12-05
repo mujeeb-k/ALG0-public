@@ -1,0 +1,18 @@
+{
+  "name": "alg0-video",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ALG0 presentation video (Remotion). Data comes from ../tools/export_video_data.py.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ALG0 out/alg0.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "@types/react": "^18.3.32",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "typescript": "^7.0.2"
+  }
+}
