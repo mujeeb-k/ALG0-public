@@ -4,7 +4,6 @@ A demonstration of agent environments and harnesses in finance.
 
 https://github.com/user-attachments/assets/accc7fba-dfc0-4753-8853-392ad632c6ef
 
-84 seconds, captions, no audio. Every number in the video comes from the recorded runs. [Download the MP4](https://github.com/mujeeb-k/ALG0-public/releases/download/v1.0/alg0.mp4).
 
 Much of the discussion around AI in finance concerns what models know. We are interested in what happens when they are given something to operate.
 
